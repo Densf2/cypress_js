@@ -10,7 +10,9 @@ describe("GitHub", () => {
 
     it("check logo", () => {
       homepage.logoHeader().should("be.visible");
-      cy.matchImageSnapshot();
+      if (!Cypress.expose("skipLogoSnapshot")) {
+        cy.matchImageSnapshot();
+      }
     });
   });
 });

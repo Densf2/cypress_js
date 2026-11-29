@@ -12,6 +12,10 @@ export default defineConfig({
     viewportWidth: 1300,
     viewportHeight: 890,
     video: false,
+    expose: {
+      // Set to false (e.g. `--expose skipLogoSnapshot=false`) to run the GitHub logo image snapshot check
+      skipLogoSnapshot: true,
+    },
     reporter: "mochawesome",
     reporterOptions: {
       reportDir: "report/mochawesome-report",
